@@ -1,0 +1,13 @@
+Item,Component,Quantity,Description,Part Number,Notes
+1,LCD Display,1,Character LCD display module,,Specify size (e.g. 16x2 / 20x4) and whether it has an I2C backpack
+2,MQ Gas Sensor,1,MQ-series gas sensor module,,Specify model (e.g. MQ-2 / MQ-135)
+3,PIR Motion Sensor,1,Passive infrared motion sensor module,,e.g. HC-SR501
+4,DHT11 Sensor,1,Temperature and humidity sensor,DHT11,
+5,Breadboard,1,Solderless breadboard,,Specify size (e.g. 830 / 400 tie-points)
+6,Red LED,1,Red LED,,Specify size (3mm / 5mm)
+7,Green LED,1,Green LED,,Specify size (3mm / 5mm)
+8,Blue LED,1,Blue LED,,Specify size (3mm / 5mm)
+9,Resistor 10kΩ,3,10kΩ resistor,,
+10,Resistor 330Ω,3,330Ω resistor,,
+11,Resistor 1kΩ,2,1kΩ resistor,,
+12,Active Buzzer,1,Active buzzer,,Specify voltage (e.g. 5V)
